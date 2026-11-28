@@ -1,0 +1,5 @@
+{
+    "Sandbox_HandsFull": "Hands Full",
+    "Sandbox_HandsFull_KeepPersonalItems": "保留个人物品",
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "启用后，移动时不会自动丢下主物品栏中的钱包、身份证、散装纸币、钥匙和钥匙圈。"
+}

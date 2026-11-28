@@ -1,0 +1,5 @@
+{
+    "Sandbox_HandsFull": "Hands Full",
+    "Sandbox_HandsFull_KeepPersonalItems": "Conservar objetos personales",
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Al activar esta opción, las carteras, las identificaciones, los billetes sueltos, las llaves y los llaveros del inventario principal no se dejan caer automáticamente al moverse."
+}

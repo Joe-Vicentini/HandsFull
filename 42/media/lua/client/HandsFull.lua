@@ -5,11 +5,58 @@ HandsFull = HandsFull or {}
 
 local positions = setmetatable({}, { __mode = "k" })
 
-local function isCarried(player, item)
+local personalItems = {
+    ["Base.Wallet"] = true,
+    ["Base.Wallet_Female"] = true,
+    ["Base.Wallet_Male"] = true,
+    ["Base.Wallet_Hide"] = true,
+    ["Base.IDcard"] = true,
+    ["Base.IDcard_Blank"] = true,
+    ["Base.IDcard_Female"] = true,
+    ["Base.IDcard_Male"] = true,
+    ["Base.IDcard_Stolen"] = true,
+    ["Base.Money"] = true,
+    ["Base.Key1"] = true,
+    ["Base.CarKey"] = true,
+    ["Base.KeyPadlock"] = true,
+    ["Base.Key_Blank"] = true,
+    ["Base.KeyRing"] = true,
+    ["Base.KeyRing_CarDealer"] = true,
+    ["Base.KeyRing_Racing12"] = true,
+    ["Base.KeyRing_Racing34"] = true,
+    ["Base.KeyRing_Racing58"] = true,
+    ["Base.KeyRing_EagleFlag"] = true,
+    ["Base.KeyRing_Bass"] = true,
+    ["Base.KeyRing_BlueFox"] = true,
+    ["Base.KeyRing_Bug"] = true,
+    ["Base.KeyRing_EightBall"] = true,
+    ["Base.KeyRing_Forged"] = true,
+    ["Base.KeyRing_Clover"] = true,
+    ["Base.KeyRing_Forged_Gold"] = true,
+    ["Base.KeyRing_Hotdog"] = true,
+    ["Base.KeyRing_Kitty"] = true,
+    ["Base.KeyRing_Large"] = true,
+    ["Base.KeyRing_Nolans"] = true,
+    ["Base.KeyRing_Panther"] = true,
+    ["Base.KeyRing_PineTree"] = true,
+    ["Base.KeyRing_PrayingHands"] = true,
+    ["Base.KeyRing_RabbitFoot"] = true,
+    ["Base.KeyRing_RainbowStar"] = true,
+    ["Base.KeyRing_RubberDuck"] = true,
+    ["Base.KeyRing_Sexy"] = true,
+    ["Base.KeyRing_Forged_Silver"] = true,
+    ["Base.KeyRing_Spiffos"] = true,
+    ["Base.KeyRing_StinkyFace"] = true,
+    ["Base.KeyRing_WestMaple"] = true,
+    ["Base.KeyRing_SecurityPass"] = true,
+}
+
+local function isCarried(player, item, keepPersonalItems)
     return item == player:getPrimaryHandItem()
         or item == player:getSecondaryHandItem()
         or player:getWornItems():contains(item)
         or player:getAttachedItems():contains(item)
+        or (keepPersonalItems and personalItems[item:getFullType()])
 end
 
 function HandsFull.onPlayerUpdate(player)
@@ -30,12 +77,14 @@ function HandsFull.onPlayerUpdate(player)
         return
     end
 
+    local options = SandboxVars and SandboxVars.HandsFull
+    local keepPersonalItems = not options or options.KeepPersonalItems ~= false
     local inventory = player:getInventory()
     local floor = ISInventoryPage.GetFloorContainer(player:getPlayerNum())
     local items = inventory:getItems()
     for i = items:size() - 1, 0, -1 do
         local item = items:get(i)
-        if not isCarried(player, item) then
+        if not isCarried(player, item, keepPersonalItems) then
             local dropSquare = ISTransferAction:getNotFullFloorSquare(player, item, floor)
             if dropSquare then
                 ISTransferAction:transferItem(player, item, inventory, floor, dropSquare)

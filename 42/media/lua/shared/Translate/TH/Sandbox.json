@@ -1,0 +1,5 @@
+{
+    "Sandbox_HandsFull": "Hands Full",
+    "Sandbox_HandsFull_KeepPersonalItems": "เก็บของใช้ส่วนตัวไว้",
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "เมื่อเปิดใช้งาน กระเป๋าสตางค์ บัตรประจำตัว ธนบัตรที่ไม่ได้เก็บรวมกัน กุญแจ และพวงกุญแจในช่องเก็บของหลักจะไม่ถูกทิ้งลงพื้นโดยอัตโนมัติขณะเคลื่อนที่"
+}

@@ -1,0 +1,5 @@
+{
+    "Sandbox_HandsFull": "Hands Full",
+    "Sandbox_HandsFull_KeepPersonalItems": "Сохранять личные вещи",
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Если включено, кошельки, удостоверения личности, отдельные купюры, ключи и связки ключей из основного инвентаря не выбрасываются автоматически при движении."
+}

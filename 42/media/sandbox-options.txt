@@ -1,0 +1,9 @@
+VERSION = 1,
+
+option HandsFull.KeepPersonalItems
+{
+    type = boolean,
+    default = true,
+    page = HandsFull,
+    translation = HandsFull_KeepPersonalItems,
+}

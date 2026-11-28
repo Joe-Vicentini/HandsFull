@@ -1,0 +1,5 @@
+{
+    "Sandbox_HandsFull": "Hands Full",
+    "Sandbox_HandsFull_KeepPersonalItems": "Keep personal items",
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "When enabled, wallets, ID cards, loose money, keys and keyrings in the main inventory are not dropped automatically when moving."
+}

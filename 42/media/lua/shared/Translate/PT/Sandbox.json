@@ -1,0 +1,5 @@
+{
+    "Sandbox_HandsFull": "Hands Full",
+    "Sandbox_HandsFull_KeepPersonalItems": "Manter objetos pessoais",
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Quando esta opção está ativa, as carteiras, os cartões de identificação, as notas soltas, as chaves e os porta-chaves do inventário principal não são largados automaticamente durante o movimento."
+}

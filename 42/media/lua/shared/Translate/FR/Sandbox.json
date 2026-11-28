@@ -1,0 +1,5 @@
+{
+    "Sandbox_HandsFull": "Hands Full",
+    "Sandbox_HandsFull_KeepPersonalItems": "Conserver les objets personnels",
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Lorsque cette option est activée, les portefeuilles, cartes d’identité, billets de banque non rangés, clés et porte-clés de l’inventaire principal ne sont pas automatiquement lâchés lors des déplacements."
+}

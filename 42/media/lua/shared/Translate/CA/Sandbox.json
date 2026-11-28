@@ -1,0 +1,5 @@
+{
+    "Sandbox_HandsFull": "Hands Full",
+    "Sandbox_HandsFull_KeepPersonalItems": "Conserva els objectes personals",
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Si s'activa, les carteres, els documents d'identitat, els bitllets solts, les claus i els clauers de l'inventari principal no es deixen caure automàticament en moure's."
+}
