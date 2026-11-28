@@ -66,18 +66,32 @@ function HandsFull.onPlayerUpdate(player)
 
     local x, y, z = player:getX(), player:getY(), player:getZ()
     local previous = positions[player]
-    positions[player] = { x = x, y = y, z = z }
-
-    if not previous or (previous.x == x and previous.y == y and previous.z == z) then
-        return
-    end
-
     local square = player:getCurrentSquare()
     if not square or player:getVehicle() or isClient() then
+        positions[player] = nil
         return
     end
 
+    if not previous then
+        positions[player] = { x = x, y = y, z = z, distance = 0 }
+        return
+    end
+
+    local dx, dy, dz = x - previous.x, y - previous.y, z - previous.z
+    if dx == 0 and dy == 0 and dz == 0 then
+        return
+    end
+
+    previous.x, previous.y, previous.z = x, y, z
+    previous.distance = previous.distance + math.sqrt(dx * dx + dy * dy + dz * dz)
+
     local options = SandboxVars and SandboxVars.HandsFull
+    local threshold = options and options.DropDistance or 3
+    if previous.distance < threshold then
+        return
+    end
+
+    previous.distance = 0
     local keepPersonalItems = not options or options.KeepPersonalItems ~= false
     local inventory = player:getInventory()
     local floor = ISInventoryPage.GetFloorContainer(player:getPlayerNum())
