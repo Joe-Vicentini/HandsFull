@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "Keep personal items",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "When enabled, wallets, ID cards, loose money, keys and keyrings in the main inventory are not dropped automatically when moving."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "When enabled, wallets, ID cards, loose money, keys and keyrings in the main inventory are not dropped automatically when moving.",
+    "Sandbox_HandsFull_PlayDropSound": "Play drop sound",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Play a sound when Hands Full automatically drops items.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Zombie attraction radius multiplier",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplies the noise radius of automatic drops (6 tiles at 1.0). Set to 0 to disable zombie attraction."
 }

@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "Behold personlige eiendeler",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Når innstillingen er aktivert, slippes ikke lommebøker, ID-kort, løse pengesedler, nøkler og nøkkelringer i hovedinventaret automatisk når du beveger deg."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Når innstillingen er aktivert, slippes ikke lommebøker, ID-kort, løse pengesedler, nøkler og nøkkelringer i hovedinventaret automatisk når du beveger deg.",
+    "Sandbox_HandsFull_PlayDropSound": "Lyd ved misting av gjenstander",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Spiller av en lyd når modden automatisk slipper gjenstander.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Multiplikator for zombienes tiltrekningsradius",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multipliserer støyradiusen ved automatisk slipp (6 ruter ved 1.0). 0 deaktiverer tiltrekning."
 }

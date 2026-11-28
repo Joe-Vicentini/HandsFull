@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "Conservar objetos personales",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Al activar esta opción, las carteras, las identificaciones, los billetes sueltos, las llaves y los llaveros del inventario principal no se dejan caer automáticamente al moverse."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Al activar esta opción, las carteras, las identificaciones, los billetes sueltos, las llaves y los llaveros del inventario principal no se dejan caer automáticamente al moverse.",
+    "Sandbox_HandsFull_PlayDropSound": "Sonido al soltar objetos",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Reproduce un sonido cuando el mod suelta objetos automáticamente.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Multiplicador del radio de atracción de zombis",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplica el radio del ruido al soltar objetos automáticamente (6 casillas con 1.0). El valor 0 desactiva la atracción."
 }

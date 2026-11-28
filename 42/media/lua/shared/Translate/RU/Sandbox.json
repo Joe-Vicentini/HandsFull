@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "Сохранять личные вещи",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Если включено, кошельки, удостоверения личности, отдельные купюры, ключи и связки ключей из основного инвентаря не выбрасываются автоматически при движении."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Если включено, кошельки, удостоверения личности, отдельные купюры, ключи и связки ключей из основного инвентаря не выбрасываются автоматически при движении.",
+    "Sandbox_HandsFull_PlayDropSound": "Звук падения предметов",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Воспроизводит звук, когда мод автоматически роняет предметы.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Множитель радиуса привлечения зомби",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Умножает радиус шума при автоматическом падении предметов (6 клеток при 1.0). Значение 0 отключает привлечение."
 }

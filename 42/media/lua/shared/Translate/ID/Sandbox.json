@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "Simpan barang pribadi",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Jika diaktifkan, dompet, kartu identitas, uang kertas lepas, kunci, dan gantungan kunci di inventaris utama tidak otomatis dijatuhkan saat bergerak."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Jika diaktifkan, dompet, kartu identitas, uang kertas lepas, kunci, dan gantungan kunci di inventaris utama tidak otomatis dijatuhkan saat bergerak.",
+    "Sandbox_HandsFull_PlayDropSound": "Suara barang jatuh",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Memutar suara saat mod menjatuhkan barang secara otomatis.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Pengali radius daya tarik zombi",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Mengalikan radius suara jatuh otomatis (6 petak pada 1.0). Nilai 0 menonaktifkan daya tarik zombi."
 }

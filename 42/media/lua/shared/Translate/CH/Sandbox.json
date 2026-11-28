@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "保留個人物品",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "啟用後，移動時不會自動丟下主物品欄中的錢包、身分證、散裝紙鈔、鑰匙和鑰匙圈。"
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "啟用後，移動時不會自動丟下主物品欄中的錢包、身分證、散裝紙鈔、鑰匙和鑰匙圈。",
+    "Sandbox_HandsFull_PlayDropSound": "物品掉落音效",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "模組自動丟下物品時播放音效。",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "殭屍吸引範圍倍率",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "調整自動掉落的噪音範圍（1.0 為 6 格）。設為 0 則不吸引殭屍。"
 }

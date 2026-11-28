@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "Manter objetos pessoais",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Quando esta opção está ativa, as carteiras, os cartões de identificação, as notas soltas, as chaves e os porta-chaves do inventário principal não são largados automaticamente durante o movimento."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Quando esta opção está ativa, as carteiras, os cartões de identificação, as notas soltas, as chaves e os porta-chaves do inventário principal não são largados automaticamente durante o movimento.",
+    "Sandbox_HandsFull_PlayDropSound": "Som ao largar objetos",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Reproduz um som quando o mod larga objetos automaticamente.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Multiplicador do raio de atração de zombies",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplica o raio do ruído ao largar objetos automaticamente (6 quadrados a 1.0). O valor 0 desativa a atração."
 }

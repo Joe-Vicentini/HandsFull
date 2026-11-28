@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "Ponechat osobní věci",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Pokud je volba zapnutá, peněženky, průkazy totožnosti, volné bankovky, klíče a kroužky na klíče v hlavním inventáři se při pohybu automaticky neodhodí."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Pokud je volba zapnutá, peněženky, průkazy totožnosti, volné bankovky, klíče a kroužky na klíče v hlavním inventáři se při pohybu automaticky neodhodí.",
+    "Sandbox_HandsFull_PlayDropSound": "Zvuk upuštění předmětů",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Přehraje zvuk při automatickém upuštění předmětů modem.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Násobitel dosahu přilákání zombíků",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Násobí dosah hluku při automatickém upuštění (6 polí při 1.0). Hodnota 0 vypne přilákání."
 }

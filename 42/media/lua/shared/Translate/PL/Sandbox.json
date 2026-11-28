@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "Zachowaj rzeczy osobiste",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Po włączeniu tej opcji portfele, dokumenty tożsamości, luźne banknoty, klucze i kółka na klucze w głównym ekwipunku nie są automatycznie upuszczane podczas ruchu."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Po włączeniu tej opcji portfele, dokumenty tożsamości, luźne banknoty, klucze i kółka na klucze w głównym ekwipunku nie są automatycznie upuszczane podczas ruchu.",
+    "Sandbox_HandsFull_PlayDropSound": "Dźwięk upuszczania przedmiotów",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Odtwarza dźwięk, gdy mod automatycznie upuszcza przedmioty.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Mnożnik promienia przyciągania zombie",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Mnoży promień hałasu automatycznego upuszczania (6 pól przy 1.0). Wartość 0 wyłącza przyciąganie."
 }

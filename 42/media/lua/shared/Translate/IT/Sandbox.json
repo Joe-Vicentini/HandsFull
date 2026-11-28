@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "Conserva gli oggetti personali",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Se attivata, questa opzione impedisce di lasciar cadere automaticamente portafogli, carte d'identità, banconote sfuse, chiavi e portachiavi presenti nell'inventario principale durante gli spostamenti."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Se attivata, questa opzione impedisce di lasciar cadere automaticamente portafogli, carte d'identità, banconote sfuse, chiavi e portachiavi presenti nell'inventario principale durante gli spostamenti.",
+    "Sandbox_HandsFull_PlayDropSound": "Suono di caduta degli oggetti",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Riproduce un suono quando la mod lascia cadere automaticamente gli oggetti.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Moltiplicatore del raggio di attrazione degli zombi",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Moltiplica il raggio del rumore della caduta automatica (6 caselle a 1.0). Il valore 0 disattiva l'attrazione."
 }

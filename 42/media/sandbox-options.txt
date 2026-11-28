@@ -7,3 +7,21 @@ option HandsFull.KeepPersonalItems
     page = HandsFull,
     translation = HandsFull_KeepPersonalItems,
 }
+
+option HandsFull.PlayDropSound
+{
+    type = boolean,
+    default = true,
+    page = HandsFull,
+    translation = HandsFull_PlayDropSound,
+}
+
+option HandsFull.DropNoiseRadiusMultiplier
+{
+    type = double,
+    min = 0.0,
+    max = 10.0,
+    default = 1.0,
+    page = HandsFull,
+    translation = HandsFull_DropNoiseRadiusMultiplier,
+}

@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "Behold personlige ejendele",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Når indstillingen er aktiveret, tabes tegnebøger, ID-kort, løse pengesedler, nøgler og nøgleringe i hovedinventaret ikke automatisk under bevægelse."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Når indstillingen er aktiveret, tabes tegnebøger, ID-kort, løse pengesedler, nøgler og nøgleringe i hovedinventaret ikke automatisk under bevægelse.",
+    "Sandbox_HandsFull_PlayDropSound": "Lyd ved tab af genstande",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Afspiller en lyd, når moddet automatisk taber genstande.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Multiplikator for zombiers tiltrækningsradius",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Ganger støjens radius ved automatisk tab (6 felter ved 1.0). 0 deaktiverer tiltrækning."
 }

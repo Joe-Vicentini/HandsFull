@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "개인 소지품 유지",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "활성화하면 이동 중 주 인벤토리에 있는 지갑, 신분증, 낱장 지폐, 열쇠 및 열쇠고리를 자동으로 떨어뜨리지 않습니다."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "활성화하면 이동 중 주 인벤토리에 있는 지갑, 신분증, 낱장 지폐, 열쇠 및 열쇠고리를 자동으로 떨어뜨리지 않습니다.",
+    "Sandbox_HandsFull_PlayDropSound": "아이템 떨어지는 소리",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "모드가 아이템을 자동으로 떨어뜨릴 때 소리를 재생합니다.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "좀비 유인 반경 배율",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "자동으로 떨어뜨릴 때 발생하는 소음 반경을 조절합니다(1.0일 때 6칸). 0은 좀비 유인을 끕니다."
 }

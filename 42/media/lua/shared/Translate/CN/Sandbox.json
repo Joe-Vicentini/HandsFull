@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "保留个人物品",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "启用后，移动时不会自动丢下主物品栏中的钱包、身份证、散装纸币、钥匙和钥匙圈。"
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "启用后，移动时不会自动丢下主物品栏中的钱包、身份证、散装纸币、钥匙和钥匙圈。",
+    "Sandbox_HandsFull_PlayDropSound": "物品掉落音效",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "模组自动丢下物品时播放音效。",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "僵尸吸引范围倍率",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "调整自动掉落的噪音范围（1.0 为 6 格）。设为 0 则不吸引僵尸。"
 }

@@ -82,16 +82,31 @@ function HandsFull.onPlayerUpdate(player)
     local inventory = player:getInventory()
     local floor = ISInventoryPage.GetFloorContainer(player:getPlayerNum())
     local items = inventory:getItems()
+    local dropped = false
     for i = items:size() - 1, 0, -1 do
         local item = items:get(i)
         if not isCarried(player, item, keepPersonalItems) then
             local dropSquare = ISTransferAction:getNotFullFloorSquare(player, item, floor)
             if dropSquare then
                 ISTransferAction:transferItem(player, item, inventory, floor, dropSquare)
+                if item:getWorldItem() then
+                    dropped = true
+                end
                 inventory:setDrawDirty(true)
                 floor:setDrawDirty(true)
                 ISInventoryPage.renderDirty = true
             end
+        end
+    end
+
+    if dropped then
+        if not options or options.PlayDropSound ~= false then
+            player:playSound("BroomDrop")
+        end
+        local multiplier = options and options.DropNoiseRadiusMultiplier or 1.0
+        local radius = math.floor(6 * multiplier + 0.5)
+        if radius > 0 then
+            player:addWorldSoundUnlessInvisible(radius, 10, false)
         end
     end
 end

@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "Зберігати особисті речі",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Якщо ввімкнено, гаманці, посвідчення особи, окремі банкноти, ключі та кільця для ключів у головному інвентарі не викидаються автоматично під час руху."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Якщо ввімкнено, гаманці, посвідчення особи, окремі банкноти, ключі та кільця для ключів у головному інвентарі не викидаються автоматично під час руху.",
+    "Sandbox_HandsFull_PlayDropSound": "Звук падіння предметів",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Відтворює звук, коли мод автоматично впускає предмети.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Множник радіуса приваблення зомбі",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Множить радіус шуму автоматичного падіння (6 клітинок за 1.0). Значення 0 вимикає приваблення."
 }

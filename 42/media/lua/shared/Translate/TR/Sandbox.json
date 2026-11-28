@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "Kişisel eşyaları koru",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Etkinleştirildiğinde ana envanterdeki cüzdanlar, kimlik kartları, tek tek banknotlar, anahtarlar ve anahtarlıklar hareket ederken otomatik olarak yere bırakılmaz."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Etkinleştirildiğinde ana envanterdeki cüzdanlar, kimlik kartları, tek tek banknotlar, anahtarlar ve anahtarlıklar hareket ederken otomatik olarak yere bırakılmaz.",
+    "Sandbox_HandsFull_PlayDropSound": "Eşya düşürme sesi",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Mod eşyaları otomatik olarak düşürdüğünde ses çalar.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Zombi çekme yarıçapı çarpanı",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Otomatik düşürme sesinin yarıçapını çarpar (1.0 için 6 kare). 0 değeri zombileri çekmeyi kapatır."
 }

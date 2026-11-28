@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "เก็บของใช้ส่วนตัวไว้",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "เมื่อเปิดใช้งาน กระเป๋าสตางค์ บัตรประจำตัว ธนบัตรที่ไม่ได้เก็บรวมกัน กุญแจ และพวงกุญแจในช่องเก็บของหลักจะไม่ถูกทิ้งลงพื้นโดยอัตโนมัติขณะเคลื่อนที่"
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "เมื่อเปิดใช้งาน กระเป๋าสตางค์ บัตรประจำตัว ธนบัตรที่ไม่ได้เก็บรวมกัน กุญแจ และพวงกุญแจในช่องเก็บของหลักจะไม่ถูกทิ้งลงพื้นโดยอัตโนมัติขณะเคลื่อนที่",
+    "Sandbox_HandsFull_PlayDropSound": "เสียงสิ่งของตก",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "เล่นเสียงเมื่อม็อดทำสิ่งของตกโดยอัตโนมัติ",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "ตัวคูณรัศมีดึงดูดซอมบี้",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "คูณรัศมีเสียงจากสิ่งของที่ตกโดยอัตโนมัติ (6 ช่องที่ค่า 1.0) ค่า 0 ปิดการดึงดูดซอมบี้"
 }

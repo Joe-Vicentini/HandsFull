@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "私物を保持する",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "有効にすると、移動時にメインインベントリ内の財布、身分証明書、ばらの紙幣、鍵、キーリングを自動で落とさなくなります。"
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "有効にすると、移動時にメインインベントリ内の財布、身分証明書、ばらの紙幣、鍵、キーリングを自動で落とさなくなります。",
+    "Sandbox_HandsFull_PlayDropSound": "アイテム落下音",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Modがアイテムを自動で落としたときに効果音を再生します。",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "ゾンビを引き寄せる範囲の倍率",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "自動落下時の騒音範囲を調整します（1.0で6マス）。0でゾンビを引き寄せなくなります。"
 }

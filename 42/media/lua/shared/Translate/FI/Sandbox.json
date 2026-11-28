@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "Säilytä henkilökohtaiset tavarat",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Kun asetus on käytössä, pääinventaarion lompakot, henkilökortit, irralliset setelit, avaimet ja avainrenkaat eivät putoa automaattisesti liikkuessa."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Kun asetus on käytössä, pääinventaarion lompakot, henkilökortit, irralliset setelit, avaimet ja avainrenkaat eivät putoa automaattisesti liikkuessa.",
+    "Sandbox_HandsFull_PlayDropSound": "Esineiden putoamisääni",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Toistaa äänen, kun modi pudottaa esineitä automaattisesti.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Zombien houkuttelusäteen kerroin",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Kertoo automaattisen pudotuksen melusäteen (6 ruutua arvolla 1.0). Arvo 0 poistaa houkuttelun."
 }

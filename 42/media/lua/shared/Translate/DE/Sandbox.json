@@ -1,5 +1,9 @@
 {
     "Sandbox_HandsFull": "Hands Full",
     "Sandbox_HandsFull_KeepPersonalItems": "Persönliche Gegenstände behalten",
-    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Wenn diese Option aktiviert ist, werden Geldbörsen, Ausweise, lose Geldscheine, Schlüssel und Schlüsselringe im Hauptinventar beim Bewegen nicht automatisch fallengelassen."
+    "Sandbox_HandsFull_KeepPersonalItems_tooltip": "Wenn diese Option aktiviert ist, werden Geldbörsen, Ausweise, lose Geldscheine, Schlüssel und Schlüsselringe im Hauptinventar beim Bewegen nicht automatisch fallengelassen.",
+    "Sandbox_HandsFull_PlayDropSound": "Fallgeräusch",
+    "Sandbox_HandsFull_PlayDropSound_tooltip": "Spielt ein Geräusch ab, wenn der Mod Gegenstände automatisch fallen lässt.",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Multiplikator für Zombie-Anlockradius",
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multipliziert den Geräuschradius beim automatischen Fallenlassen (6 Felder bei 1.0). 0 deaktiviert das Anlocken."
 }
