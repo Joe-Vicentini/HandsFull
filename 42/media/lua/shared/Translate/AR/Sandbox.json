@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "صوت سقوط الأغراض",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "تشغيل صوت عند إسقاط الأغراض تلقائيًا بواسطة التعديل.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "مضاعف نطاق جذب الزومبي",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "يضاعف نطاق ضوضاء السقوط التلقائي (6 مربعات عند 1.0). القيمة 0 تلغي جذب الزومبي."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "يضاعف نطاق ضوضاء السقوط التلقائي (6 مربعات عند 1.0). القيمة 0 تلغي جذب الزومبي.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "تخزين العناصر تلقائيًا قبل إسقاطها",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "عند الحركة، حاول تخزين العناصر السائبة في الحاويات الملبوسة قبل إسقاطها على الأرض."
 }

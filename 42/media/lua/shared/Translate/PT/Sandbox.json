@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Som ao largar objetos",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Reproduz um som quando o mod larga objetos automaticamente.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Multiplicador do raio de atração de zombies",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplica o raio do ruído ao largar objetos automaticamente (6 quadrados a 1.0). O valor 0 desativa a atração."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplica o raio do ruído ao largar objetos automaticamente (6 quadrados a 1.0). O valor 0 desativa a atração.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Guardar automaticamente os objetos antes de os largar",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Ao mover-se, tenta guardar os objetos soltos nos recipientes equipados antes de os largar no chão."
 }

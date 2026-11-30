@@ -59,6 +59,54 @@ local function isCarried(player, item, keepPersonalItems)
         or (keepPersonalItems and personalItems[item:getFullType()])
 end
 
+local function getStorageContainers(player)
+    local containers, bags, other = {}, {}, {}
+    local wornItems = player:getWornItems()
+    local back = player:getClothingItem_Back()
+    for i = 0, wornItems:size() - 1 do
+        local item = wornItems:get(i):getItem()
+        if instanceof(item, "InventoryContainer") then
+            local container = item:getInventory()
+            if container then
+                if item == back then
+                    table.insert(containers, container)
+                elseif item:getDisplayCategory() == "Bag" then
+                    table.insert(bags, container)
+                else
+                    table.insert(other, container)
+                end
+            end
+        end
+    end
+    for _, container in ipairs(bags) do
+        table.insert(containers, container)
+    end
+    for _, container in ipairs(other) do
+        table.insert(containers, container)
+    end
+    return containers
+end
+
+local function tryStoreItem(player, item, inventory, containers)
+    if #containers == 0 or not inventory:isRemoveItemAllowed(item) then
+        return false
+    end
+    for _, container in ipairs(containers) do
+        if not container:isInside(item)
+            and container:isItemAllowed(item)
+            and container:hasRoomFor(player, item) then
+            ISTransferAction:transferItem(player, item, inventory, container, nil)
+            if not inventory:getItems():contains(item) then
+                inventory:setDrawDirty(true)
+                container:setDrawDirty(true)
+                ISInventoryPage.renderDirty = true
+                return true
+            end
+        end
+    end
+    return false
+end
+
 function HandsFull.onPlayerUpdate(player)
     if not player or player:isDead() then
         return
@@ -94,12 +142,17 @@ function HandsFull.onPlayerUpdate(player)
     previous.distance = 0
     local keepPersonalItems = not options or options.KeepPersonalItems ~= false
     local inventory = player:getInventory()
+    local containers = {}
+    if not options or options.AutoStoreBeforeDrop ~= false then
+        containers = getStorageContainers(player)
+    end
     local floor = ISInventoryPage.GetFloorContainer(player:getPlayerNum())
     local items = inventory:getItems()
     local dropped = false
     for i = items:size() - 1, 0, -1 do
         local item = items:get(i)
-        if not isCarried(player, item, keepPersonalItems) then
+        if not isCarried(player, item, keepPersonalItems)
+            and not tryStoreItem(player, item, inventory, containers) then
             local dropSquare = ISTransferAction:getNotFullFloorSquare(player, item, floor)
             if dropSquare then
                 ISTransferAction:transferItem(player, item, inventory, floor, dropSquare)

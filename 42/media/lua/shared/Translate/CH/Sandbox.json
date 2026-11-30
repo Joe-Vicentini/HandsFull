@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "物品掉落音效",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "模組自動丟下物品時播放音效。",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "殭屍吸引範圍倍率",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "調整自動掉落的噪音範圍（1.0 為 6 格）。設為 0 則不吸引殭屍。"
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "調整自動掉落的噪音範圍（1.0 為 6 格）。設為 0 則不吸引殭屍。",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "丟棄前自動收納物品",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "移動時，先嘗試將散放的物品收納至穿戴的容器，再將無法收納的物品丟到地上。"
 }

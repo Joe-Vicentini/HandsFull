@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Dźwięk upuszczania przedmiotów",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Odtwarza dźwięk, gdy mod automatycznie upuszcza przedmioty.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Mnożnik promienia przyciągania zombie",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Mnoży promień hałasu automatycznego upuszczania (6 pól przy 1.0). Wartość 0 wyłącza przyciąganie."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Mnoży promień hałasu automatycznego upuszczania (6 pól przy 1.0). Wartość 0 wyłącza przyciąganie.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Automatycznie chowaj przedmioty przed upuszczeniem",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Podczas ruchu próbuje schować luźne przedmioty do noszonych pojemników, zanim upuści je na ziemię."
 }

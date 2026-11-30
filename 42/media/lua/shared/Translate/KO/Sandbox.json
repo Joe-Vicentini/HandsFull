@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "아이템 떨어지는 소리",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "모드가 아이템을 자동으로 떨어뜨릴 때 소리를 재생합니다.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "좀비 유인 반경 배율",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "자동으로 떨어뜨릴 때 발생하는 소음 반경을 조절합니다(1.0일 때 6칸). 0은 좀비 유인을 끕니다."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "자동으로 떨어뜨릴 때 발생하는 소음 반경을 조절합니다(1.0일 때 6칸). 0은 좀비 유인을 끕니다.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "떨어뜨리기 전에 아이템 자동 보관",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "이동할 때 바닥에 떨어뜨리기 전에 일반 인벤토리의 미장착 아이템을 착용 중인 수납공간에 넣으려고 시도합니다."
 }

@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Geluid bij vallende voorwerpen",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Speelt een geluid af wanneer de mod automatisch voorwerpen laat vallen.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Vermenigvuldiger van de lokradius voor zombies",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Vermenigvuldigt de geluidsradius van automatisch vallende voorwerpen (6 tegels bij 1.0). 0 schakelt het lokken uit."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Vermenigvuldigt de geluidsradius van automatisch vallende voorwerpen (6 tegels bij 1.0). 0 schakelt het lokken uit.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Voorwerpen automatisch opbergen voordat ze vallen",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Probeert bij het bewegen losse voorwerpen in gedragen opbergruimte te stoppen voordat ze op de grond vallen."
 }

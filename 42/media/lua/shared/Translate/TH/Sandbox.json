@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "เสียงสิ่งของตก",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "เล่นเสียงเมื่อม็อดทำสิ่งของตกโดยอัตโนมัติ",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "ตัวคูณรัศมีดึงดูดซอมบี้",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "คูณรัศมีเสียงจากสิ่งของที่ตกโดยอัตโนมัติ (6 ช่องที่ค่า 1.0) ค่า 0 ปิดการดึงดูดซอมบี้"
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "คูณรัศมีเสียงจากสิ่งของที่ตกโดยอัตโนมัติ (6 ช่องที่ค่า 1.0) ค่า 0 ปิดการดึงดูดซอมบี้",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "เก็บไอเทมโดยอัตโนมัติก่อนทำหล่น",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "ขณะเคลื่อนที่ จะพยายามเก็บไอเทมที่ไม่ได้สวมใส่ลงในช่องเก็บของที่สวมใส่อยู่ก่อนทำหล่นลงพื้น"
 }

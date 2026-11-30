@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "アイテム落下音",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Modがアイテムを自動で落としたときに効果音を再生します。",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "ゾンビを引き寄せる範囲の倍率",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "自動落下時の騒音範囲を調整します（1.0で6マス）。0でゾンビを引き寄せなくなります。"
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "自動落下時の騒音範囲を調整します（1.0で6マス）。0でゾンビを引き寄せなくなります。",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "落とす前にアイテムを自動収納",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "移動時に、メインインベントリ内の未装備アイテムを地面に落とす前に、装備中の収納容器に入れることを試みます。"
 }

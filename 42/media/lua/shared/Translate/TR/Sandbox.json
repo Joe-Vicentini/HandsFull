@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Eşya düşürme sesi",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Mod eşyaları otomatik olarak düşürdüğünde ses çalar.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Zombi çekme yarıçapı çarpanı",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Otomatik düşürme sesinin yarıçapını çarpar (1.0 için 6 kare). 0 değeri zombileri çekmeyi kapatır."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Otomatik düşürme sesinin yarıçapını çarpar (1.0 için 6 kare). 0 değeri zombileri çekmeyi kapatır.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Eşyaları düşürmeden önce otomatik olarak yerleştir",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Hareket ederken boşta duran eşyaları yere düşürmeden önce takılı saklama kaplarına yerleştirmeye çalışır."
 }

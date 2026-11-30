@@ -35,3 +35,11 @@ option HandsFull.DropDistance
     page = HandsFull,
     translation = HandsFull_DropDistance,
 }
+
+option HandsFull.AutoStoreBeforeDrop
+{
+    type = boolean,
+    default = true,
+    page = HandsFull,
+    translation = HandsFull_AutoStoreBeforeDrop,
+}

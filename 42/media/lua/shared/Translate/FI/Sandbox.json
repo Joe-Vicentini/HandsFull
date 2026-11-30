@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Esineiden putoamisääni",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Toistaa äänen, kun modi pudottaa esineitä automaattisesti.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Zombien houkuttelusäteen kerroin",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Kertoo automaattisen pudotuksen melusäteen (6 ruutua arvolla 1.0). Arvo 0 poistaa houkuttelun."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Kertoo automaattisen pudotuksen melusäteen (6 ruutua arvolla 1.0). Arvo 0 poistaa houkuttelun.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Siirrä esineet automaattisesti säilytykseen ennen pudottamista",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Liikkuessa irralliset esineet yritetään sijoittaa päällä oleviin säilytystiloihin ennen niiden pudottamista maahan."
 }

@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Suono di caduta degli oggetti",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Riproduce un suono quando la mod lascia cadere automaticamente gli oggetti.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Moltiplicatore del raggio di attrazione degli zombi",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Moltiplica il raggio del rumore della caduta automatica (6 caselle a 1.0). Il valore 0 disattiva l'attrazione."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Moltiplica il raggio del rumore della caduta automatica (6 caselle a 1.0). Il valore 0 disattiva l'attrazione.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Riponi automaticamente gli oggetti prima di farli cadere",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Durante il movimento, prova a riporre gli oggetti sfusi nei contenitori indossati prima di lasciarli cadere a terra."
 }

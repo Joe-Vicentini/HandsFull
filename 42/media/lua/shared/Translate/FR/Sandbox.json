@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Son de chute des objets",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Joue un son lorsque le mod lâche automatiquement des objets.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Multiplicateur du rayon d'attraction des zombies",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplie le rayon du bruit des chutes automatiques (6 cases à 1.0). La valeur 0 désactive l'attraction."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplie le rayon du bruit des chutes automatiques (6 cases à 1.0). La valeur 0 désactive l'attraction.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Ranger automatiquement les objets avant de les laisser tomber",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "En se déplaçant, tente de ranger les objets en vrac dans les contenants portés avant de les laisser tomber au sol."
 }

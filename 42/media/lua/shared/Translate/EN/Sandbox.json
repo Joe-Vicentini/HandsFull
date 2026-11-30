@@ -7,5 +7,7 @@
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Zombie attraction radius multiplier",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplies the noise radius of automatic drops (6 tiles at 1.0). Set to 0 to disable zombie attraction.",
     "Sandbox_HandsFull_DropDistance": "Movement distance before dropping (tiles)",
-    "Sandbox_HandsFull_DropDistance_tooltip": "Distance travelled on foot before each automatic drop. Turning in place does not count."
+    "Sandbox_HandsFull_DropDistance_tooltip": "Distance travelled on foot before each automatic drop. Turning in place does not count.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Automatically store items before dropping",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "When moving, try to store loose items in worn containers before dropping them on the ground."
 }

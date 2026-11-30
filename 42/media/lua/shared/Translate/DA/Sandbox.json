@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Lyd ved tab af genstande",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Afspiller en lyd, når moddet automatisk taber genstande.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Multiplikator for zombiers tiltrækningsradius",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Ganger støjens radius ved automatisk tab (6 felter ved 1.0). 0 deaktiverer tiltrækning."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Ganger støjens radius ved automatisk tab (6 felter ved 1.0). 0 deaktiverer tiltrækning.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Opbevar automatisk genstande før de tabes",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Forsøger ved bevægelse at lægge løse genstande i båret opbevaring, før de tabes på jorden."
 }

@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Fallgeräusch",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Spielt ein Geräusch ab, wenn der Mod Gegenstände automatisch fallen lässt.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Multiplikator für Zombie-Anlockradius",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multipliziert den Geräuschradius beim automatischen Fallenlassen (6 Felder bei 1.0). 0 deaktiviert das Anlocken."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multipliziert den Geräuschradius beim automatischen Fallenlassen (6 Felder bei 1.0). 0 deaktiviert das Anlocken.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Gegenstände vor dem Fallenlassen automatisch verstauen",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Beim Bewegen wird versucht, lose Gegenstände in getragene Behälter zu verstauen, bevor sie auf den Boden fallen."
 }

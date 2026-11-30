@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Tárgyak elejtésének hangja",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Hangot játszik le, amikor a mod automatikusan elejt tárgyakat.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Zombivonzási sugár szorzója",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Az automatikus elejtés zajának sugarát szorozza (1.0 esetén 6 mező). A 0 kikapcsolja a zombik vonzását."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Az automatikus elejtés zajának sugarát szorozza (1.0 esetén 6 mező). A 0 kikapcsolja a zombik vonzását.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Tárgyak automatikus elpakolása leejtés előtt",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Mozgás közben megpróbálja a szabadon lévő tárgyakat a viselt tárolókba tenni, mielőtt a földre ejtené őket."
 }

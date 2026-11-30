@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Звук падіння предметів",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Відтворює звук, коли мод автоматично впускає предмети.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Множник радіуса приваблення зомбі",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Множить радіус шуму автоматичного падіння (6 клітинок за 1.0). Значення 0 вимикає приваблення."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Множить радіус шуму автоматичного падіння (6 клітинок за 1.0). Значення 0 вимикає приваблення.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Автоматично складати предмети перед викиданням",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Під час руху намагається скласти вільні предмети в одягнені контейнери, перш ніж викинути їх на землю."
 }

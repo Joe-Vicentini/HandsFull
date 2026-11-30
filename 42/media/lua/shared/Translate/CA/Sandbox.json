@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "So de caiguda d'objectes",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Reprodueix un so quan el mod deixa caure objectes automàticament.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Multiplicador del radi d'atracció de zombis",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplica el radi del soroll de caiguda automàtica (6 caselles a 1.0). El valor 0 desactiva l'atracció."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplica el radi del soroll de caiguda automàtica (6 caselles a 1.0). El valor 0 desactiva l'atracció.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Desa automàticament els objectes abans de deixar-los caure",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "En moure't, intenta desar els objectes solts als contenidors equipats abans de deixar-los caure a terra."
 }

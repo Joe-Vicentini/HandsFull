@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "物品掉落音效",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "模组自动丢下物品时播放音效。",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "僵尸吸引范围倍率",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "调整自动掉落的噪音范围（1.0 为 6 格）。设为 0 则不吸引僵尸。"
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "调整自动掉落的噪音范围（1.0 为 6 格）。设为 0 则不吸引僵尸。",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "丢弃前自动收纳物品",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "移动时，先尝试将散放的物品收纳至穿戴的容器，再将无法收纳的物品丢到地上。"
 }

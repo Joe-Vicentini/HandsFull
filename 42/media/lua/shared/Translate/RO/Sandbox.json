@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Sunetul obiectelor scăpate",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Redă un sunet când modul scapă automat obiecte.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Multiplicatorul razei de atragere a zombilor",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplică raza zgomotului la scăparea automată (6 pătrate la 1.0). Valoarea 0 dezactivează atragerea."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplică raza zgomotului la scăparea automată (6 pătrate la 1.0). Valoarea 0 dezactivează atragerea.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Depozitează automat obiectele înainte de a le scăpa",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "În timpul deplasării, încearcă să pună obiectele libere în recipientele purtate înainte de a le scăpa pe jos."
 }

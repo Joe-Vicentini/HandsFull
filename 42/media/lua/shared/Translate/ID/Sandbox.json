@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Suara barang jatuh",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Memutar suara saat mod menjatuhkan barang secara otomatis.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Pengali radius daya tarik zombi",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Mengalikan radius suara jatuh otomatis (6 petak pada 1.0). Nilai 0 menonaktifkan daya tarik zombi."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Mengalikan radius suara jatuh otomatis (6 petak pada 1.0). Nilai 0 menonaktifkan daya tarik zombi.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Simpan barang secara otomatis sebelum menjatuhkannya",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Saat bergerak, coba simpan barang lepas ke wadah yang dikenakan sebelum menjatuhkannya ke tanah."
 }

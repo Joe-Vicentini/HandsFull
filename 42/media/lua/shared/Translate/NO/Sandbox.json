@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Lyd ved misting av gjenstander",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Spiller av en lyd når modden automatisk slipper gjenstander.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Multiplikator for zombienes tiltrekningsradius",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multipliserer støyradiusen ved automatisk slipp (6 ruter ved 1.0). 0 deaktiverer tiltrekning."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multipliserer støyradiusen ved automatisk slipp (6 ruter ved 1.0). 0 deaktiverer tiltrekning.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Oppbevar gjenstander automatisk før de mistes",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Ved bevegelse forsøkes det å legge løse gjenstander i beholdere som bæres på kroppen før de mistes på bakken."
 }

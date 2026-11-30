@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Zvuk upuštění předmětů",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Přehraje zvuk při automatickém upuštění předmětů modem.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Násobitel dosahu přilákání zombíků",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Násobí dosah hluku při automatickém upuštění (6 polí při 1.0). Hodnota 0 vypne přilákání."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Násobí dosah hluku při automatickém upuštění (6 polí při 1.0). Hodnota 0 vypne přilákání.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Automaticky uložit předměty před odhozením",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Při pohybu se pokusí uložit volné předměty do nasazených úložných prostorů, než je odhodí na zem."
 }

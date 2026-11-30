@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Som ao derrubar itens",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Reproduz um som quando o mod derruba itens automaticamente.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Multiplicador do raio de atração de zumbis",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplica o raio do ruído das quedas automáticas (6 quadrados em 1.0). O valor 0 desativa a atração."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplica o raio do ruído das quedas automáticas (6 quadrados em 1.0). O valor 0 desativa a atração.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Guardar itens automaticamente antes de derrubá-los",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Ao se mover, tenta guardar os itens soltos nos recipientes equipados antes de derrubá-los no chão."
 }

@@ -5,5 +5,7 @@
     "Sandbox_HandsFull_PlayDropSound": "Sonido al soltar objetos",
     "Sandbox_HandsFull_PlayDropSound_tooltip": "Reproduce un sonido cuando el mod suelta objetos automáticamente.",
     "Sandbox_HandsFull_DropNoiseRadiusMultiplier": "Multiplicador del radio de atracción de zombis",
-    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplica el radio del ruido al soltar objetos automáticamente (6 casillas con 1.0). El valor 0 desactiva la atracción."
+    "Sandbox_HandsFull_DropNoiseRadiusMultiplier_tooltip": "Multiplica el radio del ruido al soltar objetos automáticamente (6 casillas con 1.0). El valor 0 desactiva la atracción.",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop": "Guardar objetos automáticamente antes de soltarlos",
+    "Sandbox_HandsFull_AutoStoreBeforeDrop_tooltip": "Al moverse, intenta guardar los objetos sueltos en los contenedores que se llevan puestos antes de soltarlos al suelo."
 }
