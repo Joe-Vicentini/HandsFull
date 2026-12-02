@@ -51,6 +51,57 @@ local personalItems = {
     ["Base.KeyRing_SecurityPass"] = true,
 }
 
+local walletItems = {
+    ["Base.Money"] = true,
+    ["Base.CreditCard"] = true,
+    ["Base.IDcard"] = true,
+    ["Base.IDcard_Blank"] = true,
+    ["Base.IDcard_Female"] = true,
+    ["Base.IDcard_Male"] = true,
+    ["Base.IDcard_Stolen"] = true,
+}
+
+local purseItems = {
+    ["Base.Lipstick"] = true,
+    ["Base.MakeupEyeshadow"] = true,
+    ["Base.MakeupFoundation"] = true,
+    ["Base.Perfume"] = true,
+    ["Base.Comb"] = true,
+    ["Base.Mirror"] = true,
+    ["Base.Hairgel"] = true,
+    ["Base.Hairspray2"] = true,
+    ["Base.Locket"] = true,
+}
+
+local function getPreferredStorageType(item)
+    local fullType = item:getFullType()
+    if walletItems[fullType] then
+        return "wallet"
+    elseif purseItems[fullType] or string.match(fullType, "^Base%.Earring_")
+        or string.match(fullType, "^Base%.Bracelet_") or string.match(fullType, "^Base%.Ring_")
+        or string.match(fullType, "^Base%.Necklace_") or string.match(fullType, "^Base%.NecklaceLong_") then
+        return "purse"
+    elseif item:getCategory() == "Key" or instanceof(item, "Key") then
+        return "keyring"
+    end
+end
+
+local function getSpecialContainerType(item)
+    if not instanceof(item, "InventoryContainer") then
+        return nil
+    end
+    local fullType = item:getFullType()
+    if fullType == "Base.Wallet" or fullType == "Base.Wallet_Female"
+        or fullType == "Base.Wallet_Male" or fullType == "Base.Wallet_Hide" then
+        return "wallet"
+    elseif fullType == "Base.Purse" or fullType == "Base.Handbag" then
+        return "purse"
+    elseif (personalItems[fullType] and string.sub(fullType, 1, 12) == "Base.KeyRing")
+        or (ItemTag and ItemTag.KEY_RING and item:hasTag(ItemTag.KEY_RING)) then
+        return "keyring"
+    end
+end
+
 local function isCarried(player, item, keepPersonalItems)
     return item == player:getPrimaryHandItem()
         or item == player:getSecondaryHandItem()
@@ -87,14 +138,60 @@ local function getStorageContainers(player)
     return containers
 end
 
-local function tryStoreItem(player, item, inventory, containers)
+local function getSpecialContainers(player, inventory, keepPersonalItems)
+    local containers = { wallet = {}, purse = {}, keyring = {} }
+    local visited = {}
+    local function collect(item)
+        if not instanceof(item, "InventoryContainer") then
+            return
+        end
+        local container = item:getInventory()
+        if not container or visited[container] then
+            return
+        end
+        visited[container] = true
+        local kind = getSpecialContainerType(item)
+        if kind then
+            table.insert(containers[kind], container)
+        end
+        local items = container:getItems()
+        for i = 0, items:size() - 1 do
+            collect(items:get(i))
+        end
+    end
+
+    local items = inventory:getItems()
+    for i = 0, items:size() - 1 do
+        local item = items:get(i)
+        if isCarried(player, item, keepPersonalItems) then
+            collect(item)
+        end
+    end
+    return containers
+end
+
+local function hasRoomInParents(player, item, inventory, container)
+    local owner = container:getContainingItem()
+    local parent = owner and owner:getContainer()
+    while parent and parent ~= inventory do
+        if not parent:hasRoomFor(player, item) then
+            return false
+        end
+        owner = parent:getContainingItem()
+        parent = owner and owner:getContainer()
+    end
+    return parent == inventory
+end
+
+local function tryStoreItem(player, item, inventory, containers, checkParents)
     if #containers == 0 or not inventory:isRemoveItemAllowed(item) then
         return false
     end
     for _, container in ipairs(containers) do
         if not container:isInside(item)
             and container:isItemAllowed(item)
-            and container:hasRoomFor(player, item) then
+            and container:hasRoomFor(player, item)
+            and (not checkParents or hasRoomInParents(player, item, inventory, container)) then
             ISTransferAction:transferItem(player, item, inventory, container, nil)
             if not inventory:getItems():contains(item) then
                 inventory:setDrawDirty(true)
@@ -143,16 +240,36 @@ function HandsFull.onPlayerUpdate(player)
     local keepPersonalItems = not options or options.KeepPersonalItems ~= false
     local inventory = player:getInventory()
     local containers = {}
-    if not options or options.AutoStoreBeforeDrop ~= false then
+    local specialContainers = {}
+    local autoStore = not options or options.AutoStoreBeforeDrop ~= false
+    if autoStore then
         containers = getStorageContainers(player)
+        -- Secure loose wallets, purses and keyrings before using them as destinations.
+        local items = inventory:getItems()
+        for i = items:size() - 1, 0, -1 do
+            local item = items:get(i)
+            if getSpecialContainerType(item) and not isCarried(player, item, keepPersonalItems) then
+                tryStoreItem(player, item, inventory, containers)
+            end
+        end
+        specialContainers = getSpecialContainers(player, inventory, keepPersonalItems)
     end
     local floor = ISInventoryPage.GetFloorContainer(player:getPlayerNum())
     local items = inventory:getItems()
     local dropped = false
     for i = items:size() - 1, 0, -1 do
         local item = items:get(i)
-        if not isCarried(player, item, keepPersonalItems)
-            and not tryStoreItem(player, item, inventory, containers) then
+        local stored = false
+        if autoStore and not isCarried(player, item, false) then
+            local preferred = getPreferredStorageType(item)
+            if preferred then
+                stored = tryStoreItem(player, item, inventory, specialContainers[preferred], true)
+                    or tryStoreItem(player, item, inventory, containers)
+            elseif not isCarried(player, item, keepPersonalItems) then
+                stored = tryStoreItem(player, item, inventory, containers)
+            end
+        end
+        if not stored and not isCarried(player, item, keepPersonalItems) then
             local dropSquare = ISTransferAction:getNotFullFloorSquare(player, item, floor)
             if dropSquare then
                 ISTransferAction:transferItem(player, item, inventory, floor, dropSquare)
